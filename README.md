@@ -23,9 +23,9 @@ Each year's submissions are organized under a folder named by year:
 
 ## Years
 
-| Year | Data Partner | Folder |
-|------|-------------|--------|
-| 2026 | Stormont Vail Health (Healthcare) | [2026/](2026/) |
+| Year | Data Partner | Folder | Event Page |
+|------|-------------|--------|------------|
+| 2026 | Stormont Vail Health (Healthcare) | [2026/](2026/) | [BINUS SOCS](https://socs.binus.ac.id/data-science/event/8132/asa-datafest-at-binus-university-2026/) |
 
 ## About ASA DataFest
 
